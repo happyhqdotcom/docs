@@ -27,7 +27,7 @@ Docs aren't a side thing at HappyHQ. They're part of the product.
 
 ## Run it locally
 
-Install **Node.js 20+** and **pnpm 10.2.1+**, then:
+Install **Node.js 24+** and **pnpm 10.2.1+**, then:
 
 ```sh
 git clone https://github.com/happyhqdotcom/docs.git
