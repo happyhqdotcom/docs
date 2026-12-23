@@ -1,6 +1,18 @@
-# HappyHQ Docs
+# HappyHQ Docs — Legacy Product
 
-The source for **[happyhq.com/docs](https://happyhq.com/docs)** — the documentation site for [HappyHQ](https://happyhq.com), the AI workspace for everyday work.
+**An earlier chapter of HappyHQ.**
+
+This repository contains the documentation site for HappyHQ’s original AI workspace product. It does not describe or contain the new leadership platform.
+
+HappyHQ is moving in a new direction: executive coaching, team workshops, and AI-powered leadership intelligence for growing companies. We’re connecting feedback, assessments, and agreed development insights to help leaders and teams understand where to focus and follow progress over time.
+
+This repository remains public as a reference for the earlier product. Its existing licenses still apply; this notice does not change them or announce a new maintenance or support commitment.
+
+Curious about what’s next? Visit [happyhq.com](https://happyhq.com) or say hello at [hello@happyhq.com](mailto:hello@happyhq.com).
+
+## About the earlier product
+
+This repository is the source for [happyhq.com/docs](https://happyhq.com/docs), the documentation for the earlier AI workspace. The technical and contribution instructions below apply to that documentation site.
 
 Built with Next.js, Markdoc, and Tailwind CSS.
 
@@ -15,7 +27,7 @@ Docs aren't a side thing at HappyHQ. They're part of the product.
 
 ## Run it locally
 
-Install **Node.js 20+** and **pnpm 10.2.1+**, then:
+Install **Node.js 24+** and **pnpm 10.2.1+**, then:
 
 ```sh
 git clone https://github.com/happyhqdotcom/docs.git
